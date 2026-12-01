@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="클릭할 때마다 글자가 떨어지고 쌓이는 타이포그래피2 인터랙티브 포스터 실험.">
+  <title>타이포그래피2 · 떨어지는 글자</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32'/%3E%3Ctext x='32' y='46' text-anchor='middle' fill='white' font-family='serif' font-size='45'%3Ea%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/planck.min.js"></script>
+  <script defer src="glyphs.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <canvas id="poster" tabindex="0" role="application" aria-label="글자가 쌓이는 A4 포스터. 빈 곳을 클릭하면 글자가 떨어지고 글자를 클릭하면 무작위 색상의 원으로 변합니다. 키보드로는 스페이스로 추가, 엔터로 마지막 글자를 변환합니다."></canvas>
+    <footer>
+      <div class="instructions"><span id="hint" aria-live="polite">빈 곳을 눌러 떨어뜨리고, 글자를 눌러 터뜨려 보세요.</span><span id="counter">0개의 글자</span></div>
+      <button id="reset" type="button" aria-label="포스터 비우고 다시 시작">다시 시작 <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 7a6 6 0 1 1-.1 6M4 3v4h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </footer>
+  </main>
+</body>
+</html>
